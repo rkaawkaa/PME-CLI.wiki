@@ -4,7 +4,7 @@
 
 - Voir le diagramme de classe [Diagramme](Diagramme%20Classe)
 
-- Voir les classes Person + Employee + Executive [Ici](Classe Person%20+%20Employee%20+%20Executive)
+- Voir les classes Person + Employee + Executive [Ici](Classe-Person---Employee---Executive)
 
 - Voir la classe Company [Ici](Class%20Company)
 
