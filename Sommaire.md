@@ -4,10 +4,10 @@
 
 - Voir le diagramme de classe [Diagramme](Diagramme%20Classe)
 
-- Voir les classes Person + Employee + Executive [Ici](Classe Person + Employee + Executive)
+- Voir les classes Person + Employee + Executive [Ici](Classe Person%20+%20Employee%20+%20Executive)
 
-- Voir la classe Company [Ici](Class Company)
+- Voir la classe Company [Ici](Class%20Company)
 
-- Voir la classe ConsoleInterface [ici](Class ConsoleInterface)
+- Voir la classe ConsoleInterface [ici](Class%20ConsoleInterface)
 
-- Voir les classes Tests [ici](Class Tests)
+- Voir les classes Tests [ici](Class%20Tests)
