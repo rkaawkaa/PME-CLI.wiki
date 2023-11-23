@@ -1,1 +1,1 @@
-Welcome to the PME-CLI wiki!
+Aller sur la documentation générale [ici](Documentation%20Générale)
